@@ -14,7 +14,23 @@ An interactive desktop-based **Physics Simulation Lab** combining high-performan
 
 ##  Overview
 
-This project provides a collection of physics simulations such as **Ball collisions, Boids (flocking), waves, electric fields, and more**, wrapped inside a clean and interactive UI.
+Interactive 2D Physics Simulation Engine— C++, SFML, OOP
+
+• Developed a real-time interactive physics simulation platform featuring 8+ modules including Magnetism,
+Electricity, Ramp & Friction, Atwood Systems, Wave Motion, Oscillation, Boid’s Algorithm, Collisions, Gravity
+and Universe-scale simulations.
+
+• Built highly interactive controls supporting pause/resume, reset, save/load configurations, drag-and-drop
+interaction, zoom systems, keyboard shortcuts and parameter manipulation.
+
+• Enabled large-scale experimentation through dynamic object creation/destruction, multi-object spawning (100+
+particles), planet spawning and black-hole generation with event-driven architecture.
+
+• Designed as an educational and experimental visual sandbox featuring simulation statistics, speed controls,
+minimap, tutorial systems and physics concept visualization.
+
+• Implemented dynamic physics calculations including force, acceleration, velocity, momentum and collision
+equations with frame-based update loops and time-step driven simulation behavior
 
 *  **C++ (SFML)** → Core physics engine & rendering
 *  **React + Vite** → UI layer
